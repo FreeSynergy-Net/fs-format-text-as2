@@ -1,0 +1,5 @@
+# Open work – fs-format-text-as2
+
+Open items for this repo. Done = tick the line in the same commit that does the work.
+
+- [ ] 21.12. Open questions on the text exchange format · unverified whether a link tag without a name passes our AS2 validator; the exchange package is still an empty birth commit
